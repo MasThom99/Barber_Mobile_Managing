@@ -1,0 +1,29 @@
+# Backend
+backend/node_modules/
+backend/.env
+backend/*.log
+backend/*serviceAccount*.json
+database/*.sqlite
+database/*.db
+
+# Flutter
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.idea/
+mobile/*.iml
+mobile/ios/Pods/
+mobile/android/.gradle/
+mobile/android/local.properties
+
+# Local deliverables & archives
+*.apk
+*.zip
+*.docx
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
